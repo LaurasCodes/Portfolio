@@ -25,8 +25,9 @@
   <a href="#hero" onclick="closeMobileNav()">Home</a>
   <a href="#about" onclick="closeMobileNav()">About</a>
   <a href="#experience" onclick="closeMobileNav()">Experience</a>
+  <a href="#series" onclick="closeMobileNav()">Projects</a>
   <a href="#sweden" onclick="closeMobileNav()">Sweden</a>
-  <a href="#projects" onclick="closeMobileNav()">Projects</a>
+  <a href="https://github.com/LaurasCodes" target="_blank" rel="noopener" onclick="closeMobileNav()">GitHub</a>
   <a href="#testimonials" onclick="closeMobileNav()">Testimonials</a>
   <a href="#contact" onclick="closeMobileNav()">Contact</a>
 </div>
@@ -37,8 +38,9 @@
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
     <li><a href="#experience">Experience</a></li>
+    <li><a href="#series">Projects</a></li>
     <li><a href="#sweden">Sweden</a></li>
-    <li><a href="#projects">Projects</a></li>
+    <li><a href="https://github.com/LaurasCodes" target="_blank" rel="noopener">GitHub</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
   <a href="#contact" class="nav-cta">Get in touch</a>
@@ -72,13 +74,19 @@
             BI &amp; Data Analyst working in Power BI, DAX, SQL Server, SSIS and Python.
             I build the pipelines, models and dashboards that turn messy operational data into clear decisions.
           </p>
+          <p class="hero-sub" style="font-size:0.95em;opacity:0.85;margin-top:-6px;">
+            MSc Microdata Analysis (Business Intelligence), Dalarna University · Stockholm, Sweden
+          </p>
 
           <div class="hero-btns">
-            <a href="#projects" class="btn-primary">
+            <a href="#series" class="btn-primary">
               <i class="fas fa-chart-bar"></i> View Projects
             </a>
-            <a href="#contact" class="btn-outline">
-              <i class="fas fa-envelope"></i> Get in touch
+            <a href="https://github.com/LaurasCodes" class="btn-outline" target="_blank" rel="noopener">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/laura-ikwechegh/" class="btn-outline" target="_blank" rel="noopener">
+              <i class="fab fa-linkedin-in"></i> LinkedIn
             </a>
           </div>
         </div>
@@ -138,7 +146,7 @@
           </div>
           <div class="s2-stat">
             <div class="s2-stat-num">35+</div>
-            <div class="s2-stat-label">Report<br>Users Served</div>
+            <div class="s2-stat-label">Users on One<br>Reporting Environment</div>
           </div>
           <div class="s2-stat">
             <div class="s2-stat-num">5</div>
@@ -268,6 +276,7 @@
           <h3>Power BI Analyst</h3>
           <div class="exp-org">Zeon Global Technical Consult · Remote</div>
         </div>
+        <div class="exp-date">Sep 2025 – Present</div>
       </div>
       <ul>
         <li>Built a delivery exception-monitoring dashboard comparing shipping milestones with ERP expected dates. It flagged a critical shipment running about 10 days late, so operations expedited it and reallocated safety stock.</li>
@@ -282,6 +291,7 @@
           <h3>Data Analyst</h3>
           <div class="exp-org">Synaegis Limited · Nigeria · Junior Data Analyst → Data Analyst</div>
         </div>
+        <div class="exp-date">Jan 2022 – Apr 2025</div>
       </div>
       <ul>
         <li>Cut reporting turnaround by about 20% and got insights to decision-makers two days earlier.</li>
@@ -303,6 +313,109 @@
         <li>Followed up purchase orders and delays, raised supplier NCRs, qualified new suppliers and negotiated price and terms.</li>
       </ul>
     </article>
+  </div>
+</section>
+
+<!-- ========== SWEDEN DATA SERIES ========== -->
+<section id="series" class="section series-section" data-nav-theme="primary">
+  <div class="projects-inner">
+    <div class="projects-header">
+      <div>
+        <div class="section-label reveal">Sweden Data Series</div>
+        <h2 class="section-title reveal">Real Swedish data.<br>Real questions.</h2>
+      </div>
+      <p class="section-sub reveal" style="margin-bottom:0;">Five end-to-end Power BI builds on public Swedish sources, with no invented numbers. Each one starts with a question a Swedish business would actually ask.</p>
+    </div>
+
+    <div class="projects-grid series-grid">
+
+      <div class="project-card series-card reveal">
+        <div class="project-img-wrap">
+          <img src="assets/img/portfolio/swedish-labour-market-dashboard.jpg" alt="Swedish Labour Market Intelligence Power BI dashboard" loading="lazy">
+          <div class="project-tags-overlay"><span class="ptag">Power BI</span><span class="ptag">Complete</span></div>
+        </div>
+        <div class="project-body">
+          <h3>Swedish Labour Market Intelligence</h3>
+          <div class="project-meta"><span><i class="fas fa-circle"></i> Recruitment demand</span><span><i class="fas fa-circle"></i> Arbetsförmedlingen</span></div>
+          <p><strong>Question:</strong> Where are Swedish employers hiring, for which occupations, and what do they ask for? 500 job ads and 327 requirement records go through an SSIS pipeline into a SQL Server star schema, then into Power BI.<br><strong>Findings:</strong> Stockholm holds 28.6% of the ads analysed, staffing agencies dominate the top employers, and Swedish is the most-requested requirement: 72% of ads that name a language ask for it.</p>
+          <div class="series-stack"><span>SQL Server</span><span>SSIS</span><span>Python</span><span>Power BI</span></div>
+          <div class="project-links" style="margin-top:14px;">
+            <a href="assets/img/portfolio/swedish-labour-market-dashboard.jpg" class="p-link" target="_blank" rel="noopener"><i class="fas fa-chart-line"></i> View Dashboard</a>
+            <a href="assets/img/portfolio/swedish-labour-market-data-model.png" class="p-link" target="_blank" rel="noopener"><i class="fas fa-project-diagram"></i> Data Model</a>
+            <a href="https://github.com/LaurasCodes/swedish-labour-market-pipeline" class="p-link" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code &amp; Pipeline</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card series-card reveal">
+        <div class="project-img-wrap">
+          <img src="assets/img/portfolio/swedish-staffing-profitability-dashboard.jpg" alt="Swedish Staffing Profitability Power BI dashboard" loading="lazy">
+          <div class="project-tags-overlay"><span class="ptag">Power BI</span><span class="ptag">Complete</span></div>
+        </div>
+        <div class="project-body">
+          <h3>Swedish Staffing Profitability</h3>
+          <div class="project-meta"><span><i class="fas fa-circle"></i> Bemanning</span><span><i class="fas fa-circle"></i> Company financials</span></div>
+          <p><strong>Question:</strong> Which Swedish staffing companies are actually profitable, and how has the industry held up as hiring demand cooled? Five years of annual accounts (2021–2025) for 23 staffing companies, set against SCB job-vacancy statistics.<br><strong>Findings:</strong> Combined revenue fell 28% from its 2022 peak to 15.1 bn SEK, the operating margin has been negative since 2023, and 13 of 23 companies made an operating loss in 2025. Lernia Bemanning leads the top 10 with 397 MSEK operating profit over five years, while the biggest names by revenue (Randstad, Manpower, Adecco) were loss-making.</p>
+          <div class="series-stack"><span>Power Query (M)</span><span>DAX</span><span>Power BI</span><span>SCB API</span></div>
+          <div class="project-links" style="margin-top:14px;">
+            <a href="assets/img/portfolio/swedish-staffing-profitability-dashboard.jpg" class="p-link" target="_blank" rel="noopener"><i class="fas fa-chart-line"></i> View Dashboard</a>
+            <a href="https://github.com/LaurasCodes/swedish-staffing-profitability" class="p-link" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code &amp; Data</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card series-card reveal">
+        <div class="project-img-wrap">
+          <img src="assets/img/portfolio/swedish-electricity-prices-dashboard.jpg" alt="Swedish Electricity Prices SE1–SE4 Power BI dashboard" loading="lazy">
+          <div class="project-tags-overlay"><span class="ptag">Power BI</span><span class="ptag">Complete</span></div>
+        </div>
+        <div class="project-body">
+          <h3>Electricity Prices SE1–SE4</h3>
+          <div class="project-meta"><span><i class="fas fa-circle"></i> Energy</span><span><i class="fas fa-circle"></i> Day-ahead spot prices</span></div>
+          <p><strong>Question:</strong> How far apart are electricity prices in northern and southern Sweden, when does the gap open, and when in the day is power most expensive? Daily day-ahead prices for all four bidding zones, January 2022 to November 2026 (7,160 zone-days, hourly and 15-minute data).<br><strong>Findings:</strong> SE4 (Malmö) averaged 94.5 öre/kWh against 40.3 in SE1 (Luleå), more than twice as much. In November 2026 the SE4–SE1 gap reached 226 öre/kWh, the widest since August 2022. Southern prices peak around 08:00 and 18:00, and 7.5% of all price intervals in 2024 were negative.</p>
+          <div class="series-stack"><span>Python (API)</span><span>Power Query (M)</span><span>DAX</span><span>Power BI</span></div>
+          <div class="project-links" style="margin-top:14px;">
+            <a href="assets/img/portfolio/swedish-electricity-prices-dashboard.jpg" class="p-link" target="_blank" rel="noopener"><i class="fas fa-chart-line"></i> View Dashboard</a>
+            <a href="https://github.com/LaurasCodes/swedish-electricity-prices" class="p-link" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code &amp; Data</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card series-card reveal">
+        <div class="project-img-wrap">
+          <img src="assets/img/portfolio/swedish-tourism-guest-nights-dashboard.jpg" alt="Swedish Tourism and Guest Nights Power BI dashboard" loading="lazy">
+          <div class="project-tags-overlay"><span class="ptag">Power BI</span><span class="ptag">Complete</span></div>
+        </div>
+        <div class="project-body">
+          <h3>Swedish Tourism &amp; Guest Nights</h3>
+          <div class="project-meta"><span><i class="fas fa-circle"></i> Hospitality</span><span><i class="fas fa-circle"></i> Tillväxtverket / SCB accommodation statistics</span></div>
+          <p><strong>Question:</strong> Which regions depend most on one season, and on international guests? It started at Romme Alpin and Leksand: Dalarna's winter and summer peaks, compared across all 21 regions with monthly guest nights by visitor origin, 2015–2025.<br><strong>Findings:</strong> 2025 was a record year with 70.7 million nights, 5% above 2019, after a 36% drop in 2020. July holds 20% of all nights nationally, but 41% in Kalmar and 35% on Gotland. Dalarna and Jämtland get 43% of their nights in January–March. The international share fell from 25% to 11% in 2020 and reached a record 26% in 2025.</p>
+          <div class="series-stack"><span>Python (pandas)</span><span>Power Query (M)</span><span>DAX</span><span>Power BI</span></div>
+          <div class="project-links" style="margin-top:14px;">
+            <a href="assets/img/portfolio/swedish-tourism-guest-nights-dashboard.jpg" class="p-link" target="_blank" rel="noopener"><i class="fas fa-chart-line"></i> View Dashboard</a>
+            <a href="https://github.com/LaurasCodes/swedish-tourism-guest-nights" class="p-link" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code &amp; Data</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card series-card reveal">
+        <div class="project-img-wrap">
+          <img src="assets/img/portfolio/swedish-retail-clothing-imports-dashboard.png" alt="Swedish Clothing Imports and Retail Power BI dashboard" loading="lazy">
+          <div class="project-tags-overlay"><span class="ptag">Power BI</span><span class="ptag">Complete</span></div>
+        </div>
+        <div class="project-body">
+          <h3>Retail &amp; Clothing Import Supply Chain</h3>
+          <div class="project-meta"><span><i class="fas fa-circle"></i> Supply chain</span><span><i class="fas fa-circle"></i> SCB trade &amp; retail</span></div>
+          <p><strong>Question:</strong> Do clothing imports lead Swedish retail sales, and by how many months? Monthly clothing imports by country (SITC 84) set against the clothing stores' sales index, Jan 2015 – Sep 2026, pulled live from the SCB API.<br><strong>Findings:</strong> Imports reached SEK 55.3 bn in 2025, 18% more than in 2019, while clothing sales volume fell 16.8%. Imports and sales move in the same month (r = 0.47); the lead is seasonal, with imports peaking in Aug–Oct ahead of December. The top five countries supply 55% of imports, and China's share fell from 27% to 19% as Bangladesh rose to 13%.</p>
+          <div class="series-stack"><span>SCB PxWeb API</span><span>Star schema</span><span>DAX</span><span>Power BI</span></div>
+          <div class="project-links" style="margin-top:14px;">
+            <a href="assets/img/portfolio/swedish-retail-clothing-imports-dashboard.png" class="p-link" target="_blank" rel="noopener"><i class="fas fa-chart-line"></i> View Dashboard</a>
+            <a href="https://github.com/LaurasCodes/swedish-retail-clothing-imports" class="p-link" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code &amp; Model</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
   </div>
 </section>
 
@@ -388,109 +501,6 @@
       </div>
     </li>
   </ol>
-</section>
-
-<!-- ========== SWEDEN DATA SERIES ========== -->
-<section id="series" class="section series-section" data-nav-theme="primary">
-  <div class="projects-inner">
-    <div class="projects-header">
-      <div>
-        <div class="section-label reveal">Sweden Data Series</div>
-        <h2 class="section-title reveal">Real Swedish data.<br>Real questions.</h2>
-      </div>
-      <p class="section-sub reveal" style="margin-bottom:0;">Five end-to-end Power BI builds on public Swedish sources, with no invented numbers. Each one starts with a question a Swedish business would actually ask.</p>
-    </div>
-
-    <div class="projects-grid series-grid">
-
-      <div class="project-card series-card reveal">
-        <div class="project-img-wrap">
-          <img src="assets/img/portfolio/swedish-labour-market-dashboard.jpg" alt="Swedish Labour Market Intelligence Power BI dashboard" loading="lazy">
-          <div class="project-tags-overlay"><span class="ptag">Power BI</span><span class="ptag">Complete</span></div>
-        </div>
-        <div class="project-body">
-          <h3>Swedish Labour Market Intelligence</h3>
-          <div class="project-meta"><span><i class="fas fa-circle"></i> Recruitment demand</span><span><i class="fas fa-circle"></i> Arbetsförmedlingen</span></div>
-          <p><strong>Question:</strong> Where are Swedish employers hiring, for which occupations, and what do they ask for? 500 job ads and 327 requirement records go through an SSIS pipeline into a SQL Server star schema, then into Power BI.<br><strong>Findings:</strong> Stockholm holds 28.6% of all ads, staffing agencies dominate the top employers, and Swedish is the most-requested requirement: 72% of ads that name a language ask for it.</p>
-          <div class="series-stack"><span>SQL Server</span><span>SSIS</span><span>Python</span><span>Power BI</span></div>
-          <div class="project-links" style="margin-top:14px;">
-            <a href="assets/img/portfolio/swedish-labour-market-dashboard.jpg" class="p-link" target="_blank" rel="noopener"><i class="fas fa-chart-line"></i> View Dashboard</a>
-            <a href="assets/img/portfolio/swedish-labour-market-data-model.png" class="p-link" target="_blank" rel="noopener"><i class="fas fa-project-diagram"></i> Data Model</a>
-            <a href="https://github.com/LaurasCodes/swedish-labour-market-pipeline" class="p-link" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code &amp; Pipeline</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-card series-card reveal">
-        <div class="project-img-wrap">
-          <img src="assets/img/portfolio/swedish-staffing-profitability-dashboard.jpg" alt="Swedish Staffing Profitability Power BI dashboard" loading="lazy">
-          <div class="project-tags-overlay"><span class="ptag">Power BI</span><span class="ptag">Complete</span></div>
-        </div>
-        <div class="project-body">
-          <h3>Swedish Staffing Profitability</h3>
-          <div class="project-meta"><span><i class="fas fa-circle"></i> Bemanning</span><span><i class="fas fa-circle"></i> Company financials</span></div>
-          <p><strong>Question:</strong> Which Swedish staffing companies are actually profitable, and how has the industry held up as hiring demand cooled? Five years of annual accounts (2021–2025) for 23 staffing companies, set against SCB job-vacancy statistics.<br><strong>Findings:</strong> Combined revenue fell 28% from its 2022 peak to 15.1 bn SEK, the operating margin has been negative since 2023, and 13 of 23 companies made an operating loss in 2025. Lernia Bemanning leads the top 10 with 397 MSEK operating profit over five years, while the biggest names by revenue (Randstad, Manpower, Adecco) were loss-making.</p>
-          <div class="series-stack"><span>Power Query (M)</span><span>DAX</span><span>Power BI</span><span>SCB API</span></div>
-          <div class="project-links" style="margin-top:14px;">
-            <a href="assets/img/portfolio/swedish-staffing-profitability-dashboard.jpg" class="p-link" target="_blank" rel="noopener"><i class="fas fa-chart-line"></i> View Dashboard</a>
-            <a href="https://github.com/LaurasCodes/swedish-staffing-profitability" class="p-link" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code &amp; Data</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-card series-card reveal">
-        <div class="project-img-wrap">
-          <img src="assets/img/portfolio/swedish-electricity-prices-dashboard.jpg" alt="Swedish Electricity Prices SE1–SE4 Power BI dashboard" loading="lazy">
-          <div class="project-tags-overlay"><span class="ptag">Power BI</span><span class="ptag">Complete</span></div>
-        </div>
-        <div class="project-body">
-          <h3>Electricity Prices SE1–SE4</h3>
-          <div class="project-meta"><span><i class="fas fa-circle"></i> Energy</span><span><i class="fas fa-circle"></i> Day-ahead spot prices</span></div>
-          <p><strong>Question:</strong> How far apart are electricity prices in northern and southern Sweden, when does the gap open, and when in the day is power most expensive? Daily day-ahead prices for all four bidding zones, January 2022 to November 2026 (7,160 zone-days, hourly and 15-minute data).<br><strong>Findings:</strong> SE4 (Malmö) averaged 94.5 öre/kWh against 40.3 in SE1 (Luleå), more than twice as much. In November 2026 the SE4–SE1 gap reached 226 öre/kWh, the widest since August 2022. Southern prices peak around 08:00 and 18:00, and 7.5% of all price intervals in 2024 were negative.</p>
-          <div class="series-stack"><span>Python (API)</span><span>Power Query (M)</span><span>DAX</span><span>Power BI</span></div>
-          <div class="project-links" style="margin-top:14px;">
-            <a href="assets/img/portfolio/swedish-electricity-prices-dashboard.jpg" class="p-link" target="_blank" rel="noopener"><i class="fas fa-chart-line"></i> View Dashboard</a>
-            <a href="https://github.com/LaurasCodes/swedish-electricity-prices" class="p-link" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code &amp; Data</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-card series-card reveal">
-        <div class="project-img-wrap">
-          <img src="assets/img/portfolio/swedish-tourism-guest-nights-dashboard.jpg" alt="Swedish Tourism and Guest Nights Power BI dashboard" loading="lazy">
-          <div class="project-tags-overlay"><span class="ptag">Power BI</span><span class="ptag">Complete</span></div>
-        </div>
-        <div class="project-body">
-          <h3>Swedish Tourism &amp; Guest Nights</h3>
-          <div class="project-meta"><span><i class="fas fa-circle"></i> Hospitality</span><span><i class="fas fa-circle"></i> Tillväxtverket / SCB accommodation statistics</span></div>
-          <p><strong>Question:</strong> Which regions depend most on one season, and on international guests? It started at Romme Alpin and Leksand: Dalarna's winter and summer peaks, compared across all 21 regions with monthly guest nights by visitor origin, 2015–2025.<br><strong>Findings:</strong> 2025 was a record year with 70.7 million nights, 5% above 2019, after a 36% drop in 2020. July holds 20% of all nights nationally, but 41% in Kalmar and 35% on Gotland. Dalarna and Jämtland get 43% of their nights in January–March. The international share fell from 25% to 11% in 2020 and reached a record 26% in 2025.</p>
-          <div class="series-stack"><span>Python (pandas)</span><span>Power Query (M)</span><span>DAX</span><span>Power BI</span></div>
-          <div class="project-links" style="margin-top:14px;">
-            <a href="assets/img/portfolio/swedish-tourism-guest-nights-dashboard.jpg" class="p-link" target="_blank" rel="noopener"><i class="fas fa-chart-line"></i> View Dashboard</a>
-            <a href="https://github.com/LaurasCodes/swedish-tourism-guest-nights" class="p-link" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code &amp; Data</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-card series-card reveal">
-        <div class="project-img-wrap">
-          <img src="assets/img/portfolio/swedish-retail-clothing-imports-dashboard.png" alt="Swedish Clothing Imports and Retail Power BI dashboard" loading="lazy">
-          <div class="project-tags-overlay"><span class="ptag">Power BI</span><span class="ptag">Complete</span></div>
-        </div>
-        <div class="project-body">
-          <h3>Retail &amp; Clothing Import Supply Chain</h3>
-          <div class="project-meta"><span><i class="fas fa-circle"></i> Supply chain</span><span><i class="fas fa-circle"></i> SCB trade &amp; retail</span></div>
-          <p><strong>Question:</strong> Do clothing imports lead Swedish retail sales, and by how many months? Monthly clothing imports by country (SITC 84) set against the clothing stores' sales index, Jan 2015 – Sep 2026, pulled live from the SCB API.<br><strong>Findings:</strong> Imports reached SEK 55.3 bn in 2025, 18% more than in 2019, while clothing sales volume fell 16.8%. Imports and sales move in the same month (r = 0.47); the lead is seasonal, with imports peaking in Aug–Oct ahead of December. The top five countries supply 55% of imports, and China's share fell from 27% to 19% as Bangladesh rose to 13%.</p>
-          <div class="series-stack"><span>SCB PxWeb API</span><span>Star schema</span><span>DAX</span><span>Power BI</span></div>
-          <div class="project-links" style="margin-top:14px;">
-            <a href="assets/img/portfolio/swedish-retail-clothing-imports-dashboard.png" class="p-link" target="_blank" rel="noopener"><i class="fas fa-chart-line"></i> View Dashboard</a>
-            <a href="https://github.com/LaurasCodes/swedish-retail-clothing-imports" class="p-link" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code &amp; Model</a>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
 </section>
 
 <!-- ========== PROJECTS ========== -->
@@ -715,10 +725,10 @@
       </div>
 
       <div class="social-row">
-        <a href="https://www.linkedin.com/in/chidinma-laura-ikwechegh-4619a311b/" class="soc-btn" target="_blank" title="LinkedIn">
+        <a href="https://www.linkedin.com/in/laura-ikwechegh/" class="soc-btn" target="_blank" title="LinkedIn">
           <i class="fab fa-linkedin-in"></i>
         </a>
-        <a href="https://github.com/laurascodes" class="soc-btn" target="_blank" title="GitHub">
+        <a href="https://github.com/LaurasCodes" class="soc-btn" target="_blank" title="GitHub">
           <i class="fab fa-github"></i>
         </a>
         <a href="mailto:lauraikwechegh@gmail.com" class="soc-btn" title="Email">
@@ -762,7 +772,8 @@
   <p>© 2026 Laura Ikwechegh · Stockholm, Sweden</p>
   <p>
     <a href="https://laurascodes.github.io/Portfolio/">Portfolio</a> ·
-    <a href="https://www.linkedin.com/in/chidinma-laura-ikwechegh-4619a311b/" target="_blank">LinkedIn</a>
+    <a href="https://www.linkedin.com/in/laura-ikwechegh/" target="_blank">LinkedIn</a> ·
+    <a href="https://github.com/LaurasCodes" target="_blank" rel="noopener">GitHub</a>
   </p>
 </footer>
 
