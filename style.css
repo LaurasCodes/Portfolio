@@ -1084,3 +1084,20 @@ footer a{color:var(--primary-blue);text-decoration:none;}
   .exp-head{flex-direction:column;gap:4px;}
   .exp-date{text-align:left;}
 }
+
+/* ===== Simplified hero (single screen, name first, default cursor) ===== */
+body{cursor:auto;}
+.hero-slider{width:100%;transform:none!important;}
+.hero-slide{width:100%;}
+.hero-name{font-family:'Syne',sans-serif;font-size:clamp(1.3rem,2.2vw,1.75rem);font-weight:700;color:var(--primary-blue);margin:0 0 10px;letter-spacing:-.3px;}
+.hero-btns{margin-bottom:30px;}
+.hero-stats{display:flex;gap:28px;flex-wrap:wrap;}
+.hero-stat{display:flex;flex-direction:column;gap:4px;}
+.hero-stat-num{font-family:'Syne',sans-serif;font-size:1.6rem;font-weight:700;color:var(--heading);line-height:1;}
+.hero-stat-label{font-size:12px;color:var(--slate);line-height:1.4;}
+.orb-1,.orb-2{animation:none;}
+@media (max-width:640px){.hero-stats{gap:18px;}.hero-stat-num{font-size:1.3rem;}}
+#hero{height:auto;min-height:100vh;}
+.slide-1{padding-top:110px;padding-bottom:70px;min-height:100vh;}
+.hero-title{font-size:clamp(2rem,3.4vw,3.1rem);}
+.hero-sub{margin-bottom:16px;}

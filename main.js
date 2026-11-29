@@ -6,6 +6,7 @@
 const cursor = document.getElementById('cursor');
 const ring   = document.getElementById('cursorRing');
 let mx = 0, my = 0, rx = 0, ry = 0;
+if (cursor && ring) {
 
 document.addEventListener('mousemove', e => {
   mx = e.clientX; my = e.clientY;
@@ -38,6 +39,7 @@ document.querySelectorAll('a, button, .project-card, .skill-tag, .testimonial-ca
     ring.style.opacity  = '0.5';
   });
 });
+}
 
 /* ===========================
    SCROLL BAR + NAVBAR
@@ -129,6 +131,7 @@ updateNavTheme();
    HERO SLIDER
 =========================== */
 (function () {
+  if (!document.getElementById('heroPrev')) return;
   const slider    = document.getElementById('heroSlider');
   const dots      = document.querySelectorAll('.hero-dot');
   const totalSlides = 2;
