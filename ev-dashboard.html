@@ -215,6 +215,9 @@ body{
   .dash{padding:16px;}
   .topbar{padding:12px 16px;}
 }
+.ev-back{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;background:#2563eb;color:#fff;text-decoration:none;font-weight:600;font-size:13px;white-space:nowrap;margin-right:12px;}
+.ev-back:hover{background:#1d4ed8;}
+@media (max-width:640px){.ev-back span{display:none;}}
 </style>
 </head>
 <body>
@@ -225,6 +228,7 @@ body{
 <!-- TOP BAR -->
 <header class="topbar">
   <div class="topbar-left">
+    <a href="index.html#projects" class="ev-back" aria-label="Back to portfolio" onclick="if(document.referrer.indexOf(location.origin)===0&&history.length>1){event.preventDefault();history.back();}">&larr; <span>Back to portfolio</span></a>
     <div class="topbar-logo">BI · Lab 4</div>
     <div style="width:1px;height:20px;background:var(--border);"></div>
     <div class="topbar-title">EV Charging Network Expansion — Clustering Analysis</div>
